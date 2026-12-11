@@ -1,0 +1,60 @@
+Which of the following is a value that is written into the code of a program?
+a literal
+an assignment statement
+an operator
+a variable
+A
+Which of the following is a named storage location in the computer's memory?
+literal
+an operator
+a constant
+a variable
+D
+Which of the following is not a valid Java comment?
+/** Comment one */
+*/ Comment two /*
+// Comment three
+/* Comment four */
+B
+A Java source file must be saved with the extension
+.java
+.javac
+.src
+.class
+A
+Variables are classified according to their
+names
+values
+locations
+data types
+D
+What is the result of the following expression? 17 % 3 * 2 - 12 + 15
+105
+12
+7
+8
+C
+What is the result of the following expression? 10 + 5 * 3 - 20
+-5
+-50
+5
+25
+C
+Which Scanner class method reads a String?
+nextLine
+charAt
+nextString
+getLine
+A
+The primitive data types only allow a(n) __________ to hold a single value.
+class
+literal
+object
+variable
+D
+A(n) __________ is a dialog box that prompts the user for input.
+input box
+user prompt
+adaptive dialog
+input dialog
+D

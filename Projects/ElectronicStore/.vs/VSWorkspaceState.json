@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\build",
+    "\\build\\classes",
+    "\\build\\classes\\electronics",
+    "\\build\\classes\\electronicstore",
+    "\\build\\classes\\exception",
+    "\\build\\classes\\iface",
+    "\\build\\generated-sources",
+    "\\src",
+    "\\src\\electronicstore"
+  ],
+  "SelectedNode": "\\src\\electronicstore\\ElectronicStore.java",
+  "PreviewInSolutionExplorer": false
+}
